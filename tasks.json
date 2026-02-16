@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "description": "Eat sugar",
+    "status": "in-progress",
+    "createdAt": "2026-02-16T03:30:25.325Z",
+    "updatedAt": "2026-02-16T04:01:48.043Z"
+  },
+  {
+    "id": 3,
+    "description": "Eat popcorns",
+    "status": "done",
+    "createdAt": "2026-02-16T03:31:05.473Z",
+    "updatedAt": "2026-02-16T04:01:40.750Z"
+  },
+  {
+    "id": 4,
+    "description": "Drink milk",
+    "status": "todo",
+    "createdAt": "2026-02-16T04:08:00.181Z",
+    "updatedAt": "2026-02-16T04:08:00.181Z"
+  }
+]

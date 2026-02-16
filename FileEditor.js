@@ -17,7 +17,7 @@ class FileEditor {
             return JSON.parse(data);
 
         } catch (err) {
-            throw new Error("Erro ao ler tasks: " + err.message);
+            throw new Error("Error when reading tasks: " + err.message);
         }
     }
 
@@ -34,13 +34,27 @@ class FileEditor {
 
             fs.writeFileSync(
                 this.jsonPath,
-                JSON.stringify(tasks, null, 2), // null,2 = indentado
+                JSON.stringify(tasks, null, 2),
                 "utf-8"
             );
 
         } catch (err) {
-            throw new Error("Erro ao escrever tasks: " + err.message);
+            throw new Error("Error when writing tasks: " + err.message);
         }
+    }
+
+    saveAllTasks(tasks){
+        try {
+
+            fs.writeFileSync(
+                this.jsonPath,
+                JSON.stringify(tasks, null, 2),
+                "utf-8"
+    );
+        } catch (err) {
+            throw new Error("Error when updating tasks: " + err.message);
+        }
+
     }
 }
 

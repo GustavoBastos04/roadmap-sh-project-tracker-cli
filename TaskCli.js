@@ -1,4 +1,4 @@
-import HandleCommands from "./HandleCommands";
+import HandleCommands from "./HandleCommands.js";
 
 class TaskCli {
 
@@ -16,7 +16,7 @@ class TaskCli {
             console.log("Too many commands: " + length);
             return false;
         }
-        else if (length == 1){
+        else if (length == 0){
             console.log("Too few commands: " + length);
             return false;
         }
@@ -31,7 +31,7 @@ class TaskCli {
             return;
         }
 
-        const options = ["add", "update", "list", "mark-in-progress", "mark-done"];
+        const options = ["add", "update", "delete", "list", "mark-in-progress", "mark-done"];
 
         try {
 
@@ -42,7 +42,7 @@ class TaskCli {
                 const commandsHandler = new HandleCommands(args);
                 commandsHandler.mainCommandHandler();
             } else {
-                console.log("'" + action + "' não é uma opção válida. Encerrando a execução.");
+                console.log("'" + action + "' is not a valid option. Ending exec.");
                 return;
             }
 
